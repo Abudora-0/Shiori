@@ -29,11 +29,11 @@
   <a href="README.pt-BR.md">Português</a>
 </p>
 
-Shiori جاپانی میں بک مارک کو کہتے ہیں۔ یہ آپ کے anime، manga، manhwa اور manhua ایک شیلف پر رکھتی ہے، اکاؤنٹ بنائے بغیر۔
+‏Shiori جاپانی میں بک مارک کو کہتے ہیں۔ یہ آپ کے anime، manga، manhwa اور manhua ایک شیلف پر رکھتی ہے، اکاؤنٹ بنائے بغیر۔
 
 ## یہ کیا کرتی ہے
 
-- AniList، MyAnimeList، Kitsu اور Mihon بیک اپ سے فہرستیں لائیں۔
+- ‏AniList، MyAnimeList، Kitsu اور Mihon بیک اپ سے فہرستیں لائیں۔
 - ریٹنگ، ریویو، اپنی فہرستیں اور اعداد و شمار۔
 - نئے باب کی خبر اور نشر ہونے کے وقت کا کیلنڈر۔
 - چھ تھیم، اور PIN والی نجی شیلف۔
@@ -46,9 +46,9 @@ Shiori جاپانی میں بک مارک کو کہتے ہیں۔ یہ آپ کے a
 
 ## انسٹال کرنا
 
-[انسٹالر ڈاؤن لوڈ کریں اور چلائیں](https://shiori-landing.vercel.app/download)۔ فائل پر ڈیجیٹل دستخط نہیں ہیں، اس لیے پہلی بار Windows SmartScreen خبردار کر سکتا ہے۔ **More info** اور پھر **Run anyway** چنیں۔
+‏[انسٹالر ڈاؤن لوڈ کریں اور چلائیں](https://shiori-landing.vercel.app/download)۔ فائل پر ڈیجیٹل دستخط نہیں ہیں، اس لیے پہلی بار Windows SmartScreen خبردار کر سکتا ہے۔ **More info** اور پھر **Run anyway** چنیں۔
 
-Windows، Android اور ہر جدید براؤزر میں چلتی ہے۔
+‏Windows، Android اور ہر جدید براؤزر میں چلتی ہے۔
 
 ## مزید
 
