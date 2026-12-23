@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="midnight">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Install Shiori</title>
+  <title>Shiori: a tracker for anime and manga that stays on your device</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <meta
     name="description"
-    content="Shiori is a local-first tracker for anime, manga, manhwa and manhua. Open it and install it as an app on desktop or mobile."
+    content="Shiori is a local-first tracker for anime, manga, manhwa and manhua. Install it on Windows or Android, or open it in a browser. No account needed."
   />
+  <meta property="og:title" content="Shiori" />
+  <meta property="og:description" content="A tracker for anime, manga, manhwa and manhua that keeps your library on your own device." />
+  <meta property="og:image" content="https://shiori-landing.vercel.app/assets/dashboard.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -16,216 +19,132 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <script src="theme-init.js"></script>
 </head>
 <body>
-  <div class="noise-overlay" aria-hidden="true"></div>
-
-  <nav class="topbar">
-    <a class="topbar-brand" href="/">
-      <span class="topbar-badge" aria-hidden="true">栞</span>
-      <span>Shiori</span>
-    </a>
-    <div class="topbar-links">
-      <a href="#showcase">Screenshots</a>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="badge" lang="ja" aria-hidden="true">栞</span>Shiori</a>
+    <nav aria-label="Main">
       <a href="#features">Features</a>
-      <a href="https://github.com/Abudora-0/Shiori" target="_blank" rel="noreferrer">GitHub</a>
-      <a class="topbar-cta" href="https://shiorii.vercel.app">Open app</a>
-    </div>
-  </nav>
+      <a href="#install">Install</a>
+      <a href="docs">Docs</a>
+      <a href="https://github.com/Abudora-0/Shiori">GitHub</a>
+      <a class="btn small" href="https://shiorii.vercel.app">Open the app</a>
+    </nav>
+  </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <span
-        class="kanji-watermark"
-        style="left: 50%; top: -1.5rem; transform: translateX(-50%); font-size: 8rem;"
-        aria-hidden="true"
-        >栞</span
-      >
-      <div class="kanji-badge">栞</div>
-      <h1>Install Shiori</h1>
-      <p>
-        A local-first tracker for everything you watch and read. Add it to your
-        desktop or your phone and open it like any other app. No sign-up, no
-        server, no tracking. Your library stays on your own device.
-      </p>
-      <div class="torii-rule centered"></div>
-
-      <div class="cta">
-        <a class="btn-primary" href="https://shiorii.vercel.app/settings">
-          Open Shiori and install it
-        </a>
-        <p class="cta-note">
-          The one-tap install button lives on Shiori&#39;s own Settings page,
-          since installing only works from the app itself.
-        </p>
+  <main>
+    <section class="hero wrap">
+      <div class="pitch">
+        <h1>Never lose your place</h1>
+        <p>Shiori is Japanese for bookmark. It keeps your place in every anime, manga, manhwa and manhua you follow, on your own device and without an account.</p>
+        <div class="actions">
+          <a class="btn" href="/download">Download for Windows</a>
+          <a class="btn plain" href="/download/android">Download for Android</a>
+        </div>
+        <p class="note">Or <a href="https://shiorii.vercel.app">open it in your browser</a>. Free, MIT licensed.</p>
+      </div>
+      <div class="slips" role="group" aria-label="Choose a theme for this page">
+        <button class="slip" type="button" data-pick="midnight" aria-pressed="true"><span class="kanji" lang="ja" aria-hidden="true">夜</span><span class="label">Midnight Ink</span></button>
+        <button class="slip" type="button" data-pick="washi" aria-pressed="false"><span class="kanji" lang="ja" aria-hidden="true">紙</span><span class="label">Washi Paper</span></button>
+        <button class="slip" type="button" data-pick="panel" aria-pressed="false"><span class="kanji" lang="ja" aria-hidden="true">漫</span><span class="label">Manga Panel</span></button>
+        <button class="slip" type="button" data-pick="sakura" aria-pressed="false"><span class="kanji" lang="ja" aria-hidden="true">桜</span><span class="label">Sakura Dream</span></button>
+        <button class="slip" type="button" data-pick="neon" aria-pressed="false"><span class="kanji" lang="ja" aria-hidden="true">電</span><span class="label">Neon Tokyo</span></button>
+        <button class="slip" type="button" data-pick="zen" aria-pressed="false"><span class="kanji" lang="ja" aria-hidden="true">庭</span><span class="label">Zen Garden</span></button>
       </div>
     </section>
 
-    <section class="showcase" id="showcase">
-      <div class="browser-frame">
-        <div class="browser-frame-bar">
-          <span class="dot dot-red" aria-hidden="true"></span>
-          <span class="dot dot-yellow" aria-hidden="true"></span>
-          <span class="dot dot-green" aria-hidden="true"></span>
-          <span class="browser-frame-url">shiorii.vercel.app</span>
-        </div>
-        <img
-          src="assets/dashboard.png"
-          alt="Shiori's dashboard, showing library stats and continue watching and reading rails"
-          width="1440"
-          height="900"
-        />
+    <section class="wrap" aria-label="Demo shelf">
+      <div class="shelf">
+        <div class="shelf-head"><h2>Continue</h2><p>A demo with made-up titles. Press +1, or pull a bookmark above to change the theme.</p></div>
+        <ul>
+          <li class="card" data-at="7" data-total="12"><span class="cover c1" aria-hidden="true"></span><div><strong>Paper Lantern Road</strong><small>Anime</small><div class="meter"><i style="width: 58%"></i></div><div class="row"><output>7 / 12</output><button type="button" aria-label="Add one to Paper Lantern Road">+1</button></div></div></li>
+          <li class="card" data-at="41" data-total="58"><span class="cover c2" aria-hidden="true"></span><div><strong>The Clockmaker’s Fox</strong><small>Manga</small><div class="meter"><i style="width: 71%"></i></div><div class="row"><output>41 / 58</output><button type="button" aria-label="Add one to The Clockmaker’s Fox">+1</button></div></div></li>
+          <li class="card" data-at="88" data-total="120"><span class="cover c3" aria-hidden="true"></span><div><strong>Tidewatch</strong><small>Manhwa</small><div class="meter"><i style="width: 73%"></i></div><div class="row"><output>88 / 120</output><button type="button" aria-label="Add one to Tidewatch">+1</button></div></div></li>
+          <li class="card" data-at="3" data-total="24"><span class="cover c4" aria-hidden="true"></span><div><strong>Nine Letters Home</strong><small>Anime</small><div class="meter"><i style="width: 12%"></i></div><div class="row"><output>3 / 24</output><button type="button" aria-label="Add one to Nine Letters Home">+1</button></div></div></li>
+        </ul>
       </div>
     </section>
 
-    <section class="panels">
-      <div class="panel">
-        <div class="seigaiha" aria-hidden="true"></div>
-        <div class="panel-body">
-          <div class="panel-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="2" y="4" width="20" height="13" rx="2" />
-              <path d="M8 21h8M12 17v4" />
-            </svg>
-          </div>
-          <h3>Desktop</h3>
-          <p class="lede">Windows, macOS, or Linux, in Chrome or Edge.</p>
-          <ol class="steps">
-            <li><span class="num">1</span><span>Open Shiori in Chrome or Edge.</span></li>
-            <li>
-              <span class="num">2</span
-              ><span
-                >Go to Settings and use the install button, or click the install
-                icon in the address bar.</span
-              >
-            </li>
-            <li>
-              <span class="num">3</span
-              ><span>Confirm. Shiori opens in its own window from your dock or start menu.</span>
-            </li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="panel">
-        <div class="seigaiha" aria-hidden="true"></div>
-        <div class="panel-body">
-          <div class="panel-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="6" y="2" width="12" height="20" rx="2" />
-              <path d="M11 18h2" />
-            </svg>
-          </div>
-          <h3>Mobile</h3>
-          <p class="lede">Android or iPhone, straight from the browser.</p>
-
-          <p class="group-label">Android (Chrome)</p>
-          <ol class="steps">
-            <li><span class="num">1</span><span>Open Shiori in Chrome and go to Settings.</span></li>
-            <li>
-              <span class="num">2</span
-              ><span
-                >Use the install button there, or open Chrome&#39;s menu and choose
-                &quot;Add to Home screen&quot;.</span
-              >
-            </li>
-            <li><span class="num">3</span><span>Confirm. Shiori opens full screen, like a native app.</span></li>
-          </ol>
-
-          <p class="group-label">iPhone (Safari)</p>
-          <ol class="steps">
-            <li><span class="num">1</span><span>Open Shiori in Safari.</span></li>
-            <li><span class="num">2</span><span>Tap the Share icon, then &quot;Add to Home Screen&quot;.</span></li>
-            <li><span class="num">3</span><span>Confirm. It opens without Safari&#39;s toolbar, like a native app.</span></li>
-          </ol>
-
-          <p class="panel-note">
-            Nothing showing up anywhere, not even &quot;Add to Home screen&quot; in
-            your browser&#39;s menu? That&#39;s your phone or browser blocking app
-            installs, not a problem with Shiori. It varies by device: try updating
-            your browser, turning off Data Saver or Lite mode, or checking for a
-            shortcut/autostart permission for it in your phone&#39;s app settings
-            (common on Xiaomi, Oppo and Vivo phones).
-          </p>
-        </div>
+    <section class="wrap own">
+      <h2>Your list belongs to you</h2>
+      <div>
+        <p>Everything is stored in your browser or the installed app. There is no Shiori account and no server that holds your library.</p>
+        <p>Bring your history from AniList, MyAnimeList or Kitsu, or from a Mihon backup. Shiori matches the entries, so one series stays one series. When you want a copy, export it all as a single file.</p>
       </div>
     </section>
 
-    <section class="features" id="features">
-      <span
-        class="kanji-watermark"
-        style="left: 0; top: -1rem; font-size: 5rem;"
-        aria-hidden="true"
-        >読</span
-      >
-      <h2>What you get</h2>
-      <p class="sub">The same shelf, whichever way you open it.</p>
-      <div class="torii-rule"></div>
-
-      <div class="feature-grid">
-        <div class="feature-tile">
-          <h4>Import</h4>
-          <p>Pull in your lists from AniList, MyAnimeList, Kitsu, or a Mihon backup file.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Library</h4>
-          <p>Grid or list view, status filters, sorting, quick progress, and favorites.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Stats</h4>
-          <p>Totals, score distribution, genre breakdowns, and an activity heatmap.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Custom lists</h4>
-          <p>Curated shelves, plus smart lists that update themselves from filters.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Updates feed</h4>
-          <p>Tracks new chapters for what you&#39;re reading, with one-click catch-up.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Discover</h4>
-          <p>This season&#39;s airing anime and what&#39;s trending, added to your shelf in a tap.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Airing calendar</h4>
-          <p>Day-by-day air times with countdowns for what&#39;s in your library.</p>
-        </div>
-        <div class="feature-tile">
-          <h4>Six themes</h4>
-          <p>From a dark vermillion default to a warm paper look and a pastel palette.</p>
-        </div>
-      </div>
+    <section class="wrap">
+      <figure class="frame">
+        <img src="assets/dashboard.png" width="1440" height="900" loading="lazy" alt="Shiori's dashboard, showing library stats and continue watching and reading rails" />
+        <figcaption>The home screen in Midnight Ink, the default theme.</figcaption>
+      </figure>
     </section>
 
-    <footer>
-      <div class="footer-top">
-        <div class="footer-brand">
-          <span class="kanji-badge small" aria-hidden="true">栞</span>
-          <div>
-            <div class="footer-name">Shiori</div>
-            <p class="footer-tagline">
-              A bookmark between worlds. Local-first, no accounts, no cloud.
-            </p>
-          </div>
+    <section class="wrap" id="features">
+      <h2>On the shelf</h2>
+      <dl class="features">
+        <div><dt>Library</dt><dd>Tabs for each type, filters by status, sorting, favourites, and a grid or list view.</dd></div>
+        <div><dt>Ratings and reviews</dt><dd>Ten points with halves, reviews in markdown and quick notes on any series.</dd></div>
+        <div><dt>New chapters</dt><dd>A feed checks what you are reading and catches you up in one click. It can notify you too.</dd></div>
+        <div><dt>Airing calendar</dt><dd>Air times day by day, with a countdown for everything in your library.</dd></div>
+        <div><dt>Smart lists</dt><dd>Build a list from filters and it keeps itself up to date. Or arrange one by hand.</dd></div>
+        <div><dt>Stats</dt><dd>Days watched, scores, genres, a heatmap of your activity and a yearly wrap-up.</dd></div>
+        <div><dt>Discover</dt><dd>This season and what is trending on AniList. One press puts it on your planning shelf.</dd></div>
+        <div><dt>Quick search</dt><dd>Press <kbd>Ctrl</kbd> <kbd>K</kbd> to jump to a series and add progress without leaving the page.</dd></div>
+        <div><dt>Send to AniList</dt><dd>Push your progress and scores when you choose to. Nothing syncs by itself.</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="install">
+      <h2>Put it on your devices</h2>
+      <div class="devices">
+        <div>
+          <h3>Windows</h3>
+          <p>An installer that adds Shiori to the Start menu, in its own window.</p>
+          <a class="btn" href="/download">Download, 3.2 MB</a>
         </div>
-        <div class="footer-links">
-          <a href="https://shiorii.vercel.app">Use the web version</a>
-          <a href="https://github.com/Abudora-0/Shiori" target="_blank" rel="noreferrer"
-            >GitHub</a
-          >
-          <a
-            href="https://github.com/Abudora-0/Shiori/blob/main/LICENSE"
-            target="_blank"
-            rel="noreferrer"
-            >MIT License</a
-          >
+        <div>
+          <h3>Android</h3>
+          <p>An app package. Android asks you to allow installs from your browser the first time.</p>
+          <a class="btn" href="/download/android">Download, 1.1 MB</a>
+        </div>
+        <div>
+          <h3>iPhone, Mac and Linux</h3>
+          <p>Install it from the browser. In Safari use Share, then Add to Home Screen. In Chrome or Edge use the install icon in the address bar.</p>
+          <a class="btn" href="https://shiorii.vercel.app/settings">Open Shiori</a>
         </div>
       </div>
-      <p class="footer-copy">
-        Built for readers and watchers who keep their own shelf.
-      </p>
-    </footer>
+      <p class="note">The apps open the web version in their own window, so they need an internet connection. If something does not install, see the <a href="docs#troubleshooting">troubleshooting guide</a>.</p>
+    </section>
   </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a class="brand" href="./"><span class="badge" lang="ja" aria-hidden="true">栞</span>Shiori</a>
+        <p>A tracker for people who keep their own shelf.</p>
+      </div>
+      <nav aria-label="Get Shiori">
+        <h2>Get Shiori</h2>
+        <a href="/download">Windows</a>
+        <a href="/download/android">Android</a>
+        <a href="https://shiorii.vercel.app">Web version</a>
+      </nav>
+      <nav aria-label="Help">
+        <h2>Help</h2>
+        <a href="docs">Docs</a>
+        <a href="docs#troubleshooting">Troubleshooting</a>
+        <a href="https://github.com/Abudora-0/Shiori/issues">Report a problem</a>
+      </nav>
+      <nav aria-label="Source">
+        <h2>Source</h2>
+        <a href="https://github.com/Abudora-0/Shiori">Code on GitHub</a>
+        <a href="https://github.com/Abudora-0/Shiori/blob/main/LICENSE">MIT license</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="themes.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shiori docs</title>
+  <meta name="description" content="How to install Shiori, import your anime and manga lists, track progress, back up your library and fix common problems." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/docs.css" />
+  <script src="/theme-init.js"></script>
+</head>
+<body class="docs-page">
+<header class="topbar">
+    <a class="brand" href="/"><span class="badge" lang="ja" aria-hidden="true">栞</span>Shiori</a>
+    <nav aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#install">Install</a>
+      <a href="/docs" aria-current="page">Docs</a>
+      <a href="https://github.com/Abudora-0/Shiori">GitHub</a>
+      <a class="btn small" href="https://shiorii.vercel.app">Open the app</a>
+    </nav>
+  </header>
+
+<main class="docs">
+  <nav class="docs-toc" aria-label="On this page">
+    <ul>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#bring-in-your-lists">Bring in your lists</a></li>
+      <li><a href="#track-a-series">Track a series</a></li>
+      <li><a href="#lists">Lists</a></li>
+      <li><a href="#new-chapters-and-air-times">New chapters and air times</a></li>
+      <li><a href="#send-progress-to-anilist">Send progress to AniList</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#back-up-your-library">Back up your library</a></li>
+      <li><a href="#private-shelf">Private shelf</a></li>
+      <li><a href="#clean-up">Clean up</a></li>
+      <li><a href="#troubleshooting">Troubleshooting</a></li>
+    </ul>
+  </nav>
+  <article class="docs-body">
+    <h1>Shiori docs</h1>
+    <div class="docs-lead"><p>Shiori tracks the anime, manga, manhwa and manhua you follow. This page shows how to install it, bring in your existing lists, use each part of the app and keep your data safe.</p>
+</div>
+<section id="install">
+<h2>Install</h2>
+<div class="docs-table"><table>
+<thead><tr><th scope="col">Device</th><th scope="col">How</th></tr></thead>
+<tbody>
+<tr><td>Windows</td><td><a href="/download">Download the installer</a> and open it. Shiori appears in the Start menu.</td></tr>
+<tr><td>Android</td><td><a href="/download/android">Download the app package</a> and open it. Allow installs from your browser when Android asks.</td></tr>
+<tr><td>iPhone and iPad</td><td>Open <a href="https://shiorii.vercel.app">Shiori</a> in Safari, tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>.</td></tr>
+<tr><td>Mac, Linux, or without the installer</td><td>Open <a href="https://shiorii.vercel.app">Shiori</a> in Chrome or Edge and click the install icon in the address bar.</td></tr>
+</tbody>
+</table></div>
+<p>You can also use it in a browser tab without installing anything. All versions open the same web app, so they need an internet connection.</p>
+<blockquote><p>Each browser and each installed app has its own library. To move a library to another one, export a backup and restore it there.</p></blockquote>
+</section>
+<section id="bring-in-your-lists">
+<h2>Bring in your lists</h2>
+<p>Open <strong>Import</strong> and choose where your list is now.</p>
+<ul>
+<li><strong>AniList:</strong> enter your username. The list has to be public.</li>
+<li><strong>Kitsu:</strong> enter your username or the name from your profile address.</li>
+<li><strong>MyAnimeList:</strong> first register a free API client at <a href="https://myanimelist.net/apiconfig">myanimelist.net/apiconfig</a>, with the app type "other". Paste its Client ID in <strong>Settings</strong>, then enter your username under Import.</li>
+<li><strong>Mihon or a related app:</strong> choose the backup file. It is read in your browser and is not uploaded.</li>
+</ul>
+<p>You can import from more than one place. Shiori recognises the same series on AniList, MyAnimeList and Kitsu and keeps one entry. Your own edits, reviews and notes are never overwritten.</p>
+</section>
+<section id="track-a-series">
+<h2>Track a series</h2>
+<p>Add a series through <strong>Search</strong> or <strong>Discover</strong>. New ones from Discover go to your planning shelf.</p>
+<ul>
+<li>Press <strong>+1</strong> in the library to add an episode or chapter.</li>
+<li>Open a series to set its status, rating and dates, and to write a review or a note. Ratings go up to 10, with halves. Reviews support markdown.</li>
+<li>For many manga the chapter list is loaded live. Marking a chapter as read also marks the ones before it.</li>
+</ul>
+<p>Press <kbd>Ctrl</kbd> <kbd>K</kbd> anywhere to find a series and change its progress without leaving the page.</p>
+</section>
+<section id="lists">
+<h2>Lists</h2>
+<p>A normal list holds what you put in it. A smart list is built from filters, such as type, status or genre, and updates itself when your library changes.</p>
+</section>
+<section id="new-chapters-and-air-times">
+<h2>New chapters and air times</h2>
+<p><strong>Updates</strong> checks the series you are reading for new chapters and catches you up in one click. In Settings you can have Shiori check by itself when it opens, and allow notifications.</p>
+<p><strong>Calendar</strong> shows air times day by day, with countdowns for what is in your library.</p>
+</section>
+<section id="send-progress-to-anilist">
+<h2>Send progress to AniList</h2>
+<p>This is optional and goes one way, from Shiori to AniList. Connect your account in Settings, then send one series or all of them. Nothing is sent until you press the button.</p>
+</section>
+<section id="themes">
+<h2>Themes</h2>
+<p>Choose one under <strong>Settings</strong>. It applies at once and is remembered on that device.</p>
+<div class="docs-table"><table>
+<thead><tr><th scope="col">Theme</th><th scope="col">Look</th></tr></thead>
+<tbody>
+<tr><td>Midnight Ink</td><td>Dark, with vermilion. The default.</td></tr>
+<tr><td>Washi Paper</td><td>Warm paper and red ink</td></tr>
+<tr><td>Manga Panel</td><td>Black and white print with square corners</td></tr>
+<tr><td>Sakura Dream</td><td>Soft pink and round shapes</td></tr>
+<tr><td>Neon Tokyo</td><td>Night colours with cyan and magenta</td></tr>
+<tr><td>Zen Garden</td><td>Moss green, sand and gold</td></tr>
+</tbody>
+</table></div>
+</section>
+<section id="back-up-your-library">
+<h2>Back up your library</h2>
+<p>Your library lives in the browser's own storage. Clearing the site data deletes it, so keep a copy.</p>
+<ul>
+<li><strong>Export JSON backup</strong> saves everything to one file.</li>
+<li><strong>Auto-backup</strong> writes <code>shiori-auto-backup.json</code> to a folder you pick, about once a day when the app opens. Chrome and Edge on a computer support this.</li>
+<li><strong>Restore from backup</strong> loads a file you exported.</li>
+</ul>
+</section>
+<section id="private-shelf">
+<h2>Private shelf</h2>
+<p>Set a PIN in Settings to get a separate shelf that stays out of the normal library. It locks again when the browser closes. The PIN keeps it out of view on a shared screen. It is not meant to stop someone who has full access to your device.</p>
+</section>
+<section id="clean-up">
+<h2>Clean up</h2>
+<p>Settings also has tools for libraries that came from several places:</p>
+<ul>
+<li>find missing covers</li>
+<li>correct the type of a series, for example manga and manhwa</li>
+<li>find duplicates and merge them, keeping the best progress along with ratings, notes and lists</li>
+<li>link a local entry to AniList</li>
+</ul>
+</section>
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+<h3 id="troubleshooting-there-is-no-install-button-or-add-to-home-screen">There is no install button or "Add to Home screen"</h3>
+<p>Some phones and browsers block app installs. Update the browser and turn off data saver mode. On Xiaomi, Oppo and Vivo phones, also allow home screen shortcuts for the browser in the phone's app settings.</p>
+<h3 id="troubleshooting-my-library-is-empty">My library is empty</h3>
+<p>You are probably in a different browser or in the installed app, which has its own library. Open the one you used before, export a backup, and restore it here.</p>
+<h3 id="troubleshooting-myanimelist-import-fails">MyAnimeList import fails</h3>
+<p>Check the Client ID in Settings, and make sure your list is public.</p>
+<h3 id="troubleshooting-a-chapter-list-is-missing">A chapter list is missing</h3>
+<p>Chapter lists come from outside sites, which can be down or may not carry the series. Settings has a test that shows which sources respond.</p>
+<h3 id="troubleshooting-something-else">Something else</h3>
+<p><a href="https://github.com/Abudora-0/Shiori/issues">Open an issue</a> and say which browser and device you use.</p>
+</section>
+  </article>
+</main>
+
+<footer>
+    <div class="wrap foot">
+      <div>
+        <a class="brand" href="/"><span class="badge" lang="ja" aria-hidden="true">栞</span>Shiori</a>
+        <p>A tracker for people who keep their own shelf.</p>
+      </div>
+      <nav aria-label="Get Shiori">
+        <h2>Get Shiori</h2>
+        <a href="/download">Windows</a>
+        <a href="/download/android">Android</a>
+        <a href="https://shiorii.vercel.app">Web version</a>
+      </nav>
+      <nav aria-label="Help">
+        <h2>Help</h2>
+        <a href="/docs" aria-current="page">Docs</a>
+        <a href="/docs#troubleshooting">Troubleshooting</a>
+        <a href="https://github.com/Abudora-0/Shiori/issues">Report a problem</a>
+      </nav>
+      <nav aria-label="Source">
+        <h2>Source</h2>
+        <a href="https://github.com/Abudora-0/Shiori">Code on GitHub</a>
+        <a href="https://github.com/Abudora-0/Shiori/blob/main/LICENSE">MIT license</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
