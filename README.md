@@ -3,7 +3,7 @@
 
   # 栞 Shiori
 
-  **A local-first tracker for everything you watch and read.**
+  A tracker for everything you watch and read, kept on your own device.
 
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
   [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js&logoColor=white)](https://nextjs.org/)
@@ -13,55 +13,52 @@
   [![PWA Ready](https://img.shields.io/badge/PWA-installable-5A0FC8?logo=pwa&logoColor=white)](#)
   [![No account required](https://img.shields.io/badge/account-not%20required-brightgreen)](#)
 
-  [**Landing page & install guide →**](https://shiori-landing.vercel.app/)
+  [Website](https://shiori-landing.vercel.app) | [Open the app](https://shiorii.vercel.app) | [Download for Windows](https://shiori-landing.vercel.app/download) | [Download for Android](https://shiori-landing.vercel.app/download/android) | [Docs](https://shiori-landing.vercel.app/docs)
 
 </div>
 
-<br/>
+<p align="center">
+  <b>English</b> |
+  <a href="docs/i18n/README.ur.md">اردو</a> |
+  <a href="docs/i18n/README.hi.md">हिन्दी</a> |
+  <a href="docs/i18n/README.es.md">Español</a> |
+  <a href="docs/i18n/README.zh-CN.md">简体中文</a> |
+  <a href="docs/i18n/README.ar.md">العربية</a> |
+  <a href="docs/i18n/README.fr.md">Français</a> |
+  <a href="docs/i18n/README.pt-BR.md">Português</a>
+</p>
 
-**Shiori** (栞, "bookmark") keeps every anime, manga, manhwa and manhua you're into in
-one shelf — imported from the services you already use, stored entirely in your own
-browser. No sign-up, no server, no tracking. Rate it, review it, sort it into lists,
-and watch your year take shape on an activity heatmap.
-
-## Preview
+Shiori (栞, "bookmark") keeps the anime, manga, manhwa and manhua you follow on one shelf. You can import your lists from the services you already use, and everything is stored in your own browser. There is no account and no tracking.
 
 ![Shiori dashboard](docs/screenshot.png)
 
 ## Features
 
-- **Import** — pull in your existing lists from AniList (just a username), MyAnimeList
-  (official API), and Kitsu, or parse a Mihon / Tachiyomi-family backup file straight
-  in your browser. Cross-service dedupe keeps AniList, MAL and Kitsu entries mapped to
-  the same series instead of creating duplicates.
-- **Library** — tabs per type, status filters, sorting, search, grid or list view,
-  quick +1 progress, favorites
-- **Series pages** — synopsis, genres/tags, characters with voice actors, related
-  series, "similar to this" recommendations, community ratings and content notes, plus
-  chapter lists pulled live from a handful of scanlation aggregators with mark-read-up-to
-- **Your data, your words** — 10-point ratings with halves, markdown reviews, quick notes
-- **Stats** — totals, days watched, score distribution, genre and type breakdowns,
-  a GitHub-style activity heatmap, and a yearly wrap-up
-- **Custom lists** — curated shelves plus auto-updating smart lists built from filters
-- **Updates feed** — checks your reading list for new chapters, with one-click catch-up
-  and optional background checks + browser notifications
-- **AniList sync** — push-only, opt-in: send your local progress/score/dates back to
-  AniList whenever you choose, per series or in bulk. Nothing syncs on its own.
-- **Discover** — this season's airing anime plus trending anime/manga/manhwa from
-  AniList, added straight to your Planning shelf
-- **Quick search** — a Ctrl+K command palette to jump to any series and bump progress
-  without leaving the page
-- **Airing calendar** — day-by-day air times with countdowns for what's in your library
-- **Private shelf** — an optional PIN-gated section for anything you'd rather keep out
-  of casual view. Locks itself again the moment the browser closes.
-- **Six hand-tuned themes** — from a dark vermillion-and-indigo default to a warm paper
-  theme, a monochrome manga-panel look, a pastel shoujo palette, cyberpunk neon and a
-  quiet moss-and-sand garden
-- **Maintenance tools** — cover repair across a dozen sources, type re-classification,
-  duplicate merging, and linking local entries back to AniList
-- **Installable PWA** — with optional daily JSON backups to a folder of your choosing
+- Import your lists from AniList (a username is enough), MyAnimeList and Kitsu, or read a Mihon or Tachiyomi backup in your browser. The same series from two services becomes one entry.
+- A library with a tab per type, status filters, sorting, search, a grid or list view, favorites and a +1 button for progress.
+- Series pages with synopsis, tags, characters and voice actors, related series, recommendations, community ratings and content notes. Chapter lists come live from a handful of scanlation sites, and you can mark everything up to a chapter as read.
+- Ratings out of 10 with halves, reviews in markdown, and quick notes.
+- Stats: totals, days watched, score distribution, genres and types, an activity heatmap and a yearly wrap-up.
+- Lists you fill yourself, and smart lists that fill themselves from a filter.
+- An updates feed that checks your reading list for new chapters, with optional background checks and notifications.
+- AniList sync that only sends, and only when you ask: progress, score and dates, for one series or many.
+- Discover shows this season's anime and what is trending on AniList, and adds it to your Planning shelf.
+- `Ctrl+K` jumps to any series and changes its progress from where you are.
+- A calendar of air times with countdowns for the shows in your library.
+- A private shelf behind a PIN, which locks again when the browser closes.
+- Six themes: Midnight Ink, Washi Paper, Manga Panel, Sakura Dream, Neon Tokyo and Zen Garden.
+- Maintenance tools that repair covers, fix types, merge duplicates and link local entries to AniList.
+- It installs as an app, and can save a daily JSON backup to a folder you choose.
 
-## Getting started
+## How it works
+
+1. Shiori is a web app. The Windows and Android downloads open the same app in a window of its own.
+2. Your library lives in IndexedDB, a database inside your browser. Each browser, and each installed app, has its own.
+3. Titles, covers and air dates come from AniList when you search, add or open a series.
+4. An import is matched against the ids AniList, MyAnimeList and Kitsu give a series, which is how duplicates are avoided.
+5. Your progress leaves the browser only if you use AniList sync or export a backup.
+
+## Run it yourself
 
 ```bash
 git clone https://github.com/Abudora-0/shiori.git
@@ -86,8 +83,11 @@ Register a free API client at [myanimelist.net/apiconfig](https://myanimelist.ne
 
 ## Tech stack
 
-Next.js 15 (App Router) · TypeScript · Tailwind CSS v4 · Dexie (IndexedDB) ·
-TanStack Query · Zustand · Motion (Framer Motion)
+Next.js 15 (App Router), TypeScript, Tailwind CSS v4, Dexie (IndexedDB), TanStack Query, Zustand and Motion.
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to send one, and the [code of conduct](CODE_OF_CONDUCT.md) applies to everyone taking part. Please report security problems the way [SECURITY.md](SECURITY.md) describes.
 
 ## License
 
