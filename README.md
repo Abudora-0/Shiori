@@ -52,6 +52,10 @@ Shiori (栞, "bookmark") keeps the anime, manga, manhwa and manhua you follow on
 
 ## How it works
 
+<p align="center">
+  <img src="docs/how-it-works.svg" alt="Lists from AniList, MyAnimeList and Kitsu are matched by id, stored inside your browser, and sent back to AniList only when sync is on.">
+</p>
+
 1. Shiori is a web app. The Windows and Android downloads open the same app in a window of its own.
 2. Your library lives in IndexedDB, a database inside your browser. Each browser, and each installed app, has its own.
 3. Titles, covers and air dates come from AniList when you search, add or open a series.

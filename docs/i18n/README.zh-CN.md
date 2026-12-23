@@ -38,6 +38,10 @@ Shiori 在日语中是“书签”的意思。它把动画、漫画、韩漫和�
 
 ## 工作原理
 
+<p align="center">
+  <img src="../../docs/how-it-works.svg" alt="Shiori: 工作原理">
+</p>
+
 1. 书库保存在浏览器里，也就是你的设备上。
 2. 标题、封面和日期来自 AniList。
 3. 只有当你同步到 AniList 或导出备份时，数据才会离开设备。

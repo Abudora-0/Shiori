@@ -38,6 +38,10 @@ Shiori veut dire marque-page en japonais. Il range vos anime, manga, manhwa et m
 
 ## Comment ça marche
 
+<p align="center">
+  <img src="../../docs/how-it-works.svg" alt="Shiori: Comment ça marche">
+</p>
+
 1. La bibliothèque est gardée dans le navigateur, sur votre appareil.
 2. Les titres, couvertures et dates viennent d'AniList.
 3. Vos données ne sortent que si vous les envoyez à AniList ou exportez une sauvegarde.

@@ -38,6 +38,10 @@ Shiori quer dizer marcador de página em japonês. Reúne seus animes, mangás, 
 
 ## Como funciona
 
+<p align="center">
+  <img src="../../docs/how-it-works.svg" alt="Shiori: Como funciona">
+</p>
+
 1. A biblioteca fica dentro do navegador, no seu aparelho.
 2. Títulos, capas e datas vêm do AniList.
 3. Seus dados só saem se você enviar ao AniList ou exportar um backup.
